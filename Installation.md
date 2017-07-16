@@ -1,5 +1,3 @@
-## Installation
-
 Requirements:
 
 - ESP8266 board
