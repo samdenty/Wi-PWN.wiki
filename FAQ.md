@@ -21,4 +21,4 @@ If it can send packets but your target doesn't loose its connection, then the Wi
 
 <br>
 
-## If you have other questions or problems with the ESP8266 you can also check out the official [community forum](http://www.esp8266.com/).
+### If you have other questions or problems with the ESP8266 you can also check out the official [community forum](http://www.esp8266.com/).
