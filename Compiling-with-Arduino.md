@@ -1,5 +1,3 @@
-# Compiling with Arduino
-
 1. [Download the source code](https://github.com/Wi-PWN/Wi-PWN/archive/master.zip) of this project.
 
 2. Open up the [drivers](https://github.com/samdenty99/Wi-PWN/drivers) folder and install the appropriate driver for your board (Install both if you are unsure).
