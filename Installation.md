@@ -6,7 +6,7 @@ Requirements:
 - Micro-USB cable
 - Computer (Windows)
 
-### <a name="nodemcu"></a>Method 1: Flashing with NodeMCU-Flasher  
+### Flashing the Wi-PWN binary 
 
 1. [Download](https://github.com/samdenty99/Wi-PWN/raw/master/arduino/Wi-PWN/Wi-PWN.ino.nodemcu.bin) the latest Wi-PWN binary.
 
