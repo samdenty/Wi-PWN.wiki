@@ -19,8 +19,6 @@ Requirements:
 
 <br>
 
-<br>
-
 ### Drivers
 
 |CP210x|CH34x|
