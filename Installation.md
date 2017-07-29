@@ -16,3 +16,14 @@ Requirements:
 4. Go to the `Config` tab and click on the gear icon in the first entry.
 6. Browse for the `.bin` file you just downloaded and click open.
 7. Go to the `Operation` tab and click the <kbd>Flash(F)</kbd> button.
+
+<br>
+
+<br>
+
+### Drivers
+
+|CP210x|CH34x|
+|:---:|:---:|
+| [Drivers](https://github.com/samdenty99/Wi-PWN/tree/master/drivers/CP210x) | [Drivers](https://github.com/samdenty99/Wi-PWN/tree/master/drivers/CH34x) |
+|<img src="https://raw.githubusercontent.com/samdenty99/Wi-PWN/master/drivers/CP210x-board.png" height="200px">|<img src="https://raw.githubusercontent.com/samdenty99/Wi-PWN/master/drivers/CH34x-board.png" height="200px">|
