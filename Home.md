@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 Welcome to the Wi-PWN documentation!
 
 Don't speak English? See the [translations](https://samdenty99.github.io/r?https://github.com/samdenty99/Wi-PWN/wiki/Translations) page
