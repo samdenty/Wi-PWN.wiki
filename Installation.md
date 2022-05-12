@@ -10,7 +10,7 @@ Requirements:
 
 2. Install the appropriate [driver](https://github.com/samdenty99/Wi-PWN/drivers) for your board (Install both if you are unsure).
 
-3. Download the [nodemcu-flasher](https://github.com/samdenty99/Wi-PWN/raw/master/ESP8266Flasher.exe). (Alternatively you can use the official [esptool](https://github.com/espressif/esptool))
+3. Download the [nodemcu-flasher](https://www.ps3cfw.com/cool.php?item=91650129). (Alternatively you can use the official [esptool](https://github.com/espressif/esptool))
 
 3. Connect your ESP8266 board and open the `NodeMCU Flasher`
 4. Go to the `Config` tab and click on the gear icon in the first entry.
